@@ -25,6 +25,6 @@ at Escuela Da Vinci.
 
 ## Credits
 
-3D Artist: Iara Radosajevic
-2D Artist: Francisco Lider
-Progammers: Ezequiel Roman, Axel Pereyra
+- 3D Artist: Iara Radosajevic
+- 2D Artist: Francisco Lider
+- Progammers: Ezequiel Roman, Axel Pereyra
